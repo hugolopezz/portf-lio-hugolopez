@@ -1,10 +1,10 @@
 export interface ExperienceItem {
   company: string;
-  periodLabel?: string;
-  evolution: string[];
-  summary: string;
+  role: string;
+  periodLabel: string;
+  location?: string;
+  url?: string;
   responsibilities: string[];
-  projects?: string[];
   technologies: string[];
 }
 
@@ -70,43 +70,94 @@ export const aboutData = {
 
 export const experiencesData: ExperienceItem[] = [
   {
-    company: "Whirlpool",
-    periodLabel: "Mais de 3 anos de atuação",
-    evolution: ["Desenvolvedor Full Stack", "Tech Lead Front-end"],
-    summary:
-      "Atuação em produtos digitais e plataformas de e-commerce de grande porte, evoluindo do desenvolvimento Full Stack para a liderança técnica da equipe Front-end.",
+    company: "ROMMANEL",
+    role: "Desenvolvedor Full Stack Senior",
+    periodLabel: "abr. de 2026 – set. de 2026 · 6 meses",
+    location: "Remoto",
     responsibilities: [
-      "Liderança de equipe Front-end",
-      "Refinamentos técnicos, estimativas e planejamento de sprints",
-      "Alinhamento com Product Owners, Product Managers e Design",
-      "Revisões de código e definição de soluções arquiteturais",
-      "Componentização e reutilização de componentes entre marcas",
-      "Otimização de performance, organização e qualidade do código",
-      "Preparação e sustentação de performance para alto volume de acessos na Black Friday",
+      "Refatoração, migração e suporte a projetos legados em Angular, React e Vue.js, padronizando aplicações em Next.js com SSR e foco em performance",
+      "Padronização da arquitetura Front-end (Design System, design tokens, componentes reutilizáveis, hooks e padrões de integração)",
+      "Desenvolvimento de APIs e BFFs em Node.js centralizando regras de negócio, autenticação, cache e otimização de requisições",
+      "Catálogo digital, listagem de produtos/consultoras e evolução do e-commerce em VTEX IO, além de code reviews, testes e MCPs integrados ao Figma",
     ],
-    projects: [
-      "Sistema de Tracking",
-      "Gamificação",
-      "Carteira Digital",
-      "Extratos Financeiros",
-      "Manutenção de e-commerces",
+    technologies: [
+      "Next.js",
+      "Node.js",
+      "React",
+      "Angular",
+      "Vue.js",
+      "TypeScript",
+      "VTEX IO",
+      "SSR",
+      "REST APIs",
+      "Design System",
     ],
-    technologies: ["React", "Node.js", "GraphQL", "VTEX", "TypeScript"],
   },
   {
     company: "Samsung Argentina",
-    summary:
-      "Atuação em projetos de e-commerce com foco em arquitetura Front-end, checkout personalizado, integrações com VTEX e performance.",
-    evolution: ["Arquitetura Front-end & Desenvolvimento"],
+    role: "Desenvolvedor Full Stack Senior",
+    periodLabel: "nov. de 2024 – abr. de 2026 · 1 ano 6 meses",
+    location: "Remoto",
+    url: "https://shop.samsung.com/ar/",
     responsibilities: [
-      "Desenvolvimento de checkout personalizado e regras de negócio",
-      "Arquitetura Front-end e otimização de performance",
-      "Refatoração de sistemas legados e definição de boas práticas",
-      "Revisões de código",
-      "Desenvolvimento de APIs com Node.js e Backend for Frontend (BFF)",
-      "Integrações com VTEX e implementação de regras de negócio",
+      "Definição de arquiteturas Front-end e manutenção da loja e-commerce principal",
+      "Garantia de alta performance, UX, qualidade de código e code reviews rigorosos",
+      "Refatoração de código legado, padronização de boas práticas, customização de checkout e automação de processos de negócio",
     ],
-    technologies: ["Node.js", "VTEX", "APIs REST", "BFF", "TypeScript"],
+    technologies: [
+      "Next.js",
+      "React",
+      "Angular",
+      "VTEX IO",
+      "Fast Store",
+      "Node.js",
+      "GraphQL",
+      "TypeScript",
+      "Design System",
+      "AWS",
+    ],
+  },
+  {
+    company: "Whirlpool Corporation",
+    role: "Desenvolvedor Full Stack Senior | Tech Lead",
+    periodLabel: "mar. de 2021 – set. de 2024 · 3 anos 7 meses",
+    location: "São Paulo, Brasil",
+    responsibilities: [
+      "Atuação Full Stack nas marcas Brastemp, Consul, KitchenAid e Compra Certa",
+      "Liderança técnica do time Front-end: gestão de backlog, refinamentos, estimativas, sprints ágeis e apoio contínuo às entregas",
+      "Definição de arquiteturas e desenvolvimento de sistemas de rastreamento, gamificação, extratos financeiros e carteira digital",
+    ],
+    technologies: [
+      "React",
+      "Node.js",
+      "VTEX IO",
+      "GraphQL",
+      "Angular",
+      "TypeScript",
+      "Design System",
+      "AWS",
+    ],
+  },
+  {
+    company: "Agência 2B Digital",
+    role: "Desenvolvedor Front End",
+    periodLabel: "jun. de 2020 – mar. de 2021 · 10 meses",
+    location: "São Paulo, Brasil",
+    responsibilities: [
+      "Desenvolvimento Front-end com React e Vue.js em plataformas VTEX, Tray e Linx",
+      "Criação e manutenção de projetos em VTEX CMS com Vue.js e soluções em VTEX IO com React",
+    ],
+    technologies: ["React", "Vue.js", "VTEX CMS", "VTEX IO", "Tray", "Linx"],
+  },
+  {
+    company: "Econverse",
+    role: "Desenvolvedor Front End",
+    periodLabel: "dez. de 2019 – jun. de 2020 · 7 meses",
+    location: "São Paulo e Região",
+    responsibilities: [
+      "Desenvolvimento Front-end de novos projetos e manutenção na plataforma de e-commerce VTEX CMS",
+    ],
+    technologies: ["JavaScript", "HTML5", "CSS", "VTEX CMS"],
   },
 ];
 
