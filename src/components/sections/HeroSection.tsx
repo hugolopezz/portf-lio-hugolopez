@@ -91,7 +91,7 @@ export function HeroSection() {
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <a
                 href={heroData.primaryCta.href}
-                className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-accent to-accent-2 px-6 py-3 text-sm font-bold text-slate-950 shadow-lg shadow-cyan-500/20 transition-opacity hover:opacity-90"
+                className="inline-flex items-center gap-2 rounded-xl bg-[#12b8d8] shadow-[0_0_24px_rgba(18,184,216,0.35)] transition-colors hover:bg-[#2cc9e6] px-6 py-3 text-sm font-bold text-[#0b1626]"
               >
                 {heroData.primaryCta.label}
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />

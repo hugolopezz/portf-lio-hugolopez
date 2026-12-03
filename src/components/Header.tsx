@@ -76,7 +76,7 @@ export function Header() {
           ))}
           <a
             href="#contato"
-            className="ml-3 rounded-lg bg-gradient-to-r from-accent to-accent-2 px-4 py-2 text-sm font-semibold text-slate-950 transition-opacity hover:opacity-90"
+            className="ml-3 rounded-lg bg-[#12b8d8] shadow-[0_0_24px_rgba(18,184,216,0.35)] transition-colors hover:bg-[#2cc9e6] px-4 py-2 text-sm font-semibold text-[#0b1626]"
           >
             Vamos conversar
           </a>
@@ -116,7 +116,7 @@ export function Header() {
               <a
                 href="#contato"
                 onClick={() => setMobileOpen(false)}
-                className="block w-full rounded-lg bg-gradient-to-r from-accent to-accent-2 px-4 py-2.5 text-center text-sm font-semibold text-slate-950"
+                className="block w-full rounded-lg bg-[#12b8d8] shadow-[0_0_24px_rgba(18,184,216,0.35)] transition-colors hover:bg-[#2cc9e6] px-4 py-2.5 text-center text-sm font-semibold text-[#0b1626]"
               >
                 Vamos conversar
               </a>

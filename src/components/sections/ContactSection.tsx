@@ -19,7 +19,7 @@ export function ContactSection() {
               href={siteConfig.links.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-accent to-accent-2 px-7 py-3.5 text-base font-bold text-slate-950 shadow-lg shadow-cyan-500/20 transition-opacity hover:opacity-90"
+              className="inline-flex items-center gap-2 rounded-xl bg-[#12b8d8] shadow-[0_0_24px_rgba(18,184,216,0.35)] transition-colors hover:bg-[#2cc9e6] px-7 py-3.5 text-base font-bold text-[#0b1626]"
             >
               Conectar no LinkedIn
               <ExternalLink className="h-4 w-4" aria-hidden="true" />
