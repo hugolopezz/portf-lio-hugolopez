@@ -277,17 +277,28 @@ export const complementaryData: ComplementaryTopic[] = [
 
 export const pokeHeroData = {
   title: "Poke Hero World",
-  subtitle: "Projeto adicional — Produto e tecnologia",
+  subtitle: "Projeto em destaque — Plataforma Web em Tempo Real",
+  url: "https://pokehero.com.br",
+  headline:
+    "Plataforma web em tempo real construída do zero: backend autoritativo em Go, comunicação via WebSockets, pagamentos integrados e deploy na AWS.",
   description:
-    "Projeto de jogo online com sistemas de progressão, economia virtual, atividades e comunidade. Experiência complementar voltada à visão de produto, organização e participação na evolução de um projeto digital.",
-  contributions: [
-    "Evolução do produto",
-    "Documentação e briefings",
-    "Organização de funcionalidades",
-    "Estratégias de SEO",
-    "Divulgação e aquisição de jogadores",
-    "Experiência dos usuários",
-    "Estruturação de sistemas e atividades",
+    "Atuação Full-Stack de ponta a ponta na arquitetura e desenvolvimento de uma aplicação web de alta concorrência, com servidor em tempo real, persistência em PostgreSQL, integração de pagamentos e painel administrativo.",
+  highlights: [
+    "Backend autoritativo em Go com comunicação em tempo real via WebSockets",
+    "Persistência de dados em PostgreSQL (AWS RDS) e monitoramento via CloudWatch",
+    "Integração de pagamentos com Stripe e PIX, autenticação JWT e painel administrativo",
+    "Pipelines e automações de build em Node.js com deploy em ambiente AWS",
+  ],
+  stacks: [
+    "TypeScript",
+    "React / Next.js",
+    "Go",
+    "WebSockets",
+    "PostgreSQL",
+    "Stripe",
+    "JWT",
+    "AWS (RDS & CloudWatch)",
+    "Node.js",
   ],
 };
 
