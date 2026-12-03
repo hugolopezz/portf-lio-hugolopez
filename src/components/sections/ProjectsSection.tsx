@@ -1,4 +1,5 @@
-import { projectsData } from "@/data/portfolio";
+import { ExternalLink } from "lucide-react";
+import { brandLinks, projectsData } from "@/data/portfolio";
 
 export function ProjectsSection() {
   return (
@@ -19,7 +20,25 @@ export function ProjectsSection() {
           </p>
         </div>
 
-        <div className="mt-10 grid gap-6 md:grid-cols-2">
+        <div className="mt-6 flex flex-wrap items-center gap-2.5">
+          <span className="mr-1 font-mono text-[11px] tracking-wider text-muted uppercase">
+            Marcas:
+          </span>
+          {brandLinks.map((brand) => (
+            <a
+              key={brand.name}
+              href={brand.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-surface px-3 py-1.5 text-xs font-semibold tracking-tight text-foreground transition-colors hover:border-accent hover:text-accent"
+            >
+              <span>{brand.name}</span>
+              <ExternalLink className="h-3 w-3 opacity-60" aria-hidden="true" />
+            </a>
+          ))}
+        </div>
+
+        <div className="mt-8 grid gap-6 md:grid-cols-2">
           {projectsData.map((project) => (
             <article
               key={project.id}

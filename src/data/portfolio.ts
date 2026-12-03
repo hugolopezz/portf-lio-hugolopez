@@ -161,6 +161,15 @@ export const experiencesData: ExperienceItem[] = [
   },
 ];
 
+export const brandLinks = [
+  { name: "Rommanel", url: "https://www.rommanel.com.br/" },
+  { name: "Samsung Argentina", url: "https://shop.samsung.com/ar/" },
+  { name: "Brastemp", url: "https://www.brastemp.com.br/" },
+  { name: "Consul", url: "https://www.consul.com.br/" },
+  { name: "KitchenAid", url: "https://www.kitchenaid.com.br/" },
+  { name: "Compra Certa", url: "https://www.compracerta.com.br/" },
+] as const;
+
 export const projectsData: ProjectItem[] = [
   {
     id: "checkout-personalizado",
