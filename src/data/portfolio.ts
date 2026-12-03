@@ -168,6 +168,32 @@ export const brandLinks = [
   { name: "Compra Certa", url: "https://www.compracerta.com.br/" },
 ] as const;
 
+export const rommanelProject = {
+  company: "Rommanel",
+  title: "E-commerce próprio e portal das consultoras",
+  description: "Loja construída do zero, integrada ao estoque físico e online dos distribuidores.",
+  columns: [
+    {
+      title: "E-commerce do zero",
+      flow: ["Produto", "Filtros", "Carrinho", "Checkout"],
+      items: [
+        "Página de produto e categorização",
+        "Estoque por distribuidor",
+        "API de estoque físico + online",
+      ],
+    },
+    {
+      title: "Portal das consultoras",
+      items: [
+        "Cadastro de produtos pela consultora",
+        "Edição livre da própria vitrine",
+        "Cada consultora com seu site",
+      ],
+    },
+  ],
+  technologies: ["Next.js", "Node.js", "VTEX IO", "BFF", "Design System"],
+};
+
 export const projectsData: ProjectItem[] = [
   {
     id: "checkout-personalizado",

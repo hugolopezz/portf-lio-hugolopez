@@ -43,7 +43,14 @@ export function ExperienceSection() {
                       </a>
                     )}
                   </div>
-                  <p className="font-mono text-[11px] text-muted">{exp.periodLabel}</p>
+                  <p className="whitespace-nowrap font-mono text-[11px] text-muted">
+                    {exp.periodLabel.split(" · ")[0]}
+                  </p>
+                  {exp.periodLabel.split(" · ")[1] && (
+                    <span className="mt-1 inline-block whitespace-nowrap rounded-full bg-accent/10 px-2 py-0.5 text-[11px] font-semibold text-accent">
+                      {exp.periodLabel.split(" · ")[1]}
+                    </span>
+                  )}
                 </div>
               </div>
 
@@ -79,7 +86,7 @@ export function ExperienceSection() {
                 <BrandLogo name={exp.company} size="sm" />
                 <span className="font-semibold text-foreground">{exp.company}</span>
                 <span className="text-sm text-muted">{exp.role}</span>
-                <span className="ml-auto font-mono text-[11px] text-muted">{exp.periodLabel}</span>
+                <span className="ml-auto whitespace-nowrap font-mono text-[11px] text-muted">{exp.periodLabel}</span>
               </li>
             ))}
           </ul>
