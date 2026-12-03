@@ -230,15 +230,15 @@ function WhirlpoolCard() {
 function RommanelCard() {
   const r = rommanelProject;
   return (
-    <article className="reveal flex flex-col rounded-2xl border border-amber-400/35 bg-gradient-to-br from-amber-500/12 via-surface-elevated to-surface-elevated p-5 transition-all hover:-translate-y-0.5 hover:border-amber-300/70 sm:p-6 md:col-span-3">
+    <article className="reveal flex flex-col rounded-2xl border border-cyan-400/35 bg-gradient-to-br from-cyan-500/12 via-surface-elevated to-surface-elevated p-5 transition-all hover:-translate-y-0.5 hover:border-cyan-300/70 sm:p-6 md:col-span-3">
       <div className="flex items-center justify-between gap-3">
         <div className="flex items-center gap-3">
           <BrandLogo name={r.company} size="sm" />
-          <span className="text-xs font-semibold tracking-wide text-amber-300 uppercase">
+          <span className="text-xs font-semibold tracking-wide text-cyan-300 uppercase">
             {r.company}
           </span>
         </div>
-        <span className="rounded-full bg-amber-400 px-2.5 py-0.5 text-[11px] font-bold text-slate-950">
+        <span className="rounded-full bg-[#12b8d8] px-2.5 py-0.5 text-[11px] font-bold text-slate-950">
           Mais recente
         </span>
       </div>
@@ -252,7 +252,7 @@ function RommanelCard() {
         {r.columns.map((col, i) => (
           <div key={col.title} className="rounded-xl border border-white/10 bg-background/50 p-4">
             <div className="flex items-center gap-2.5">
-              <span className="flex h-6 w-6 items-center justify-center rounded-md bg-amber-400 text-[11px] font-bold text-slate-950">
+              <span className="flex h-6 w-6 items-center justify-center rounded-md bg-[#12b8d8] text-[11px] font-bold text-slate-950">
                 {i + 1}
               </span>
               <h4 className="text-base font-bold text-foreground">{col.title}</h4>
@@ -262,11 +262,11 @@ function RommanelCard() {
               <div className="mt-3 flex flex-wrap items-center gap-1.5">
                 {col.flow.map((step, n) => (
                   <div key={step} className="flex items-center gap-1.5">
-                    <span className="rounded-md border border-amber-400/25 bg-amber-400/10 px-2 py-0.5 text-xs font-semibold text-amber-100">
+                    <span className="rounded-md border border-cyan-400/25 bg-cyan-400/10 px-2 py-0.5 text-xs font-semibold text-cyan-100">
                       {step}
                     </span>
                     {n < col.flow.length - 1 && (
-                      <ArrowRight className="h-3 w-3 text-amber-300" aria-hidden="true" />
+                      <ArrowRight className="h-3 w-3 text-cyan-300" aria-hidden="true" />
                     )}
                   </div>
                 ))}
@@ -276,7 +276,7 @@ function RommanelCard() {
             <ul className="mt-3 space-y-1.5 text-sm font-medium text-slate-200">
               {col.items.map((item) => (
                 <li key={item} className="flex items-start gap-2">
-                  <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-amber-400" aria-hidden="true" />
+                  <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#12b8d8]" aria-hidden="true" />
                   {item}
                 </li>
               ))}
@@ -287,7 +287,7 @@ function RommanelCard() {
 
       <div className="mt-5 flex flex-wrap gap-1.5">
         {r.technologies.map((tech) => (
-          <span key={tech} className="rounded-md border border-amber-400/25 bg-amber-400/10 px-2 py-0.5 font-mono text-[11px] font-medium text-amber-200">
+          <span key={tech} className="rounded-md border border-cyan-400/25 bg-cyan-400/10 px-2 py-0.5 font-mono text-[11px] font-medium text-cyan-200">
             {tech}
           </span>
         ))}

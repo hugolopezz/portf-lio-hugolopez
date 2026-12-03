@@ -3,7 +3,7 @@ import { brandLinks } from "@/data/portfolio";
 import { BrandLogo } from "@/components/ui/BrandLogo";
 
 const context: Record<string, { group: string; tone: string }> = {
-  Rommanel: { group: "E-commerce próprio", tone: "hover:border-amber-300/70 hover:shadow-amber-500/20" },
+  Rommanel: { group: "E-commerce próprio", tone: "hover:border-cyan-300/70 hover:shadow-cyan-500/20" },
   "Samsung Argentina": { group: "Checkout customizado", tone: "hover:border-sky-300/70 hover:shadow-sky-500/20" },
   Brastemp: { group: "Tracking", tone: "hover:border-cyan-300/70 hover:shadow-cyan-500/20" },
   Consul: { group: "Tracking", tone: "hover:border-emerald-300/70 hover:shadow-emerald-500/20" },
@@ -66,7 +66,7 @@ export function BrandsSection() {
                   <span className="transition-transform duration-300 group-hover:scale-110">
                     <BrandLogo name={brand.name} size="xl" />
                   </span>
-                  <span className="mt-4 text-base font-bold text-foreground">
+                  <span className="mt-4 whitespace-nowrap text-sm font-bold text-foreground sm:text-[15px]">
                     {brand.name}
                   </span>
                   {c && (

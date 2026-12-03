@@ -1,6 +1,4 @@
 const domains: Record<string, string> = {
-  ROMMANEL: "rommanel.com.br",
-  Rommanel: "rommanel.com.br",
   "Samsung Argentina": "samsung.com",
   "Whirlpool Corporation": "whirlpool.com",
   Whirlpool: "whirlpool.com",
@@ -13,8 +11,6 @@ const domains: Record<string, string> = {
 
 // Marcas cujo favicon público é de baixa resolução: monograma nítido em código
 const monograms: Record<string, { text: string; className: string }> = {
-  ROMMANEL: { text: "R", className: "bg-neutral-950 text-[#d4af37] font-serif italic" },
-  Rommanel: { text: "R", className: "bg-neutral-950 text-[#d4af37] font-serif italic" },
   Consul: { text: "C", className: "bg-[#78b51e] text-white font-sans" },
 };
 
@@ -46,6 +42,23 @@ export function BrandLogo({
         : size === "xs"
           ? "h-5 w-5 p-0.5 rounded-md"
           : "h-11 w-11 p-1.5";
+
+  if (name === "Rommanel" || name === "ROMMANEL") {
+    return (
+      <span
+        role="img"
+        aria-label={`Logo ${name}`}
+        className={`${box} inline-flex shrink-0 items-center justify-center overflow-hidden rounded-xl bg-white shadow-sm ring-1 ring-white/10`}
+      >
+        <svg viewBox="0 0 64 64" className="h-full w-full" fill="none" stroke="#2b2b2b" strokeWidth="2.6" strokeLinejoin="round" strokeLinecap="round" aria-hidden="true">
+          <path d="M32 30 C26 16 12 8 7 13 C3 18 9 28 20 31 C10 33 7 42 12 47 C17 52 27 46 32 36" />
+          <path d="M32 30 C38 16 52 8 57 13 C61 18 55 28 44 31 C54 33 57 42 52 47 C47 52 37 46 32 36" />
+          <path d="M32 24 L32 46" />
+          <path d="M32 24 C30 19 27 16 25 15 M32 24 C34 19 37 16 39 15" strokeWidth="1.8" />
+        </svg>
+      </span>
+    );
+  }
 
   if (mono) {
     const textSize =
