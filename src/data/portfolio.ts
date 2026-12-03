@@ -142,8 +142,9 @@ export const experiencesData: ExperienceItem[] = [
     periodLabel: "jun. de 2020 – mar. de 2021 · 10 meses",
     location: "São Paulo, Brasil",
     responsibilities: [
-      "React e Vue.js",
-      "VTEX, Tray e Linx",
+      "React e Vue.js na prática",
+      "Lojas VTEX, Tray e Linx",
+      "Entregas em time",
     ],
     technologies: ["React", "Vue.js", "VTEX CMS", "VTEX IO", "Tray", "Linx"],
   },
@@ -153,7 +154,10 @@ export const experiencesData: ExperienceItem[] = [
     periodLabel: "dez. de 2019 – jun. de 2020 · 7 meses",
     location: "São Paulo e Região",
     responsibilities: [
-      "Front-end em VTEX CMS",
+      "Início da carreira",
+      "HTML, CSS, JavaScript e jQuery",
+      "Lojas VTEX CMS",
+      "Aprendizado com o time",
     ],
     technologies: ["JavaScript", "HTML5", "CSS", "VTEX CMS"],
   },

@@ -84,9 +84,16 @@ export function ExperienceSection() {
             {earlier.map((exp) => (
               <li key={exp.company} className="flex flex-wrap items-center gap-x-4 gap-y-1 px-5 py-3.5">
                 <BrandLogo name={exp.company} size="sm" />
-                <span className="font-semibold text-foreground">{exp.company}</span>
-                <span className="text-sm text-muted">{exp.role}</span>
-                <span className="ml-auto whitespace-nowrap font-mono text-[11px] text-muted">{exp.periodLabel}</span>
+                <div className="min-w-0 flex-1">
+                  <p className="flex flex-wrap items-baseline gap-x-3">
+                    <span className="font-semibold text-foreground">{exp.company}</span>
+                    <span className="text-sm text-accent">{exp.role}</span>
+                  </p>
+                  <p className="mt-0.5 text-xs text-muted">
+                    {exp.responsibilities.join(" · ")}
+                  </p>
+                </div>
+                <span className="whitespace-nowrap font-mono text-[11px] text-muted">{exp.periodLabel}</span>
               </li>
             ))}
           </ul>
