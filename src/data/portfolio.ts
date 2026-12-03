@@ -37,9 +37,9 @@ export interface ComplementaryTopic {
 export const heroData = {
   eyebrow: "DESENVOLVEDOR DE SOFTWARE SÊNIOR / TECH LEAD",
   headline:
-    "Construindo soluções digitais escaláveis e experiências de software de qualidade.",
+    "Arquitetura de e-commerce em alta escala e liderança técnica Front-end.",
   description:
-    "Desenvolvedor de Software Sênior com experiência em arquitetura Front-end, desenvolvimento Full Stack, soluções de e-commerce em VTEX, GA4, DataLayer e liderança técnica em empresas como Rommanel, Whirlpool e Samsung Argentina.",
+    "Desenvolvedor de Software Sênior e Tech Lead com experiência em VTEX IO, Checkout customizado, Design Systems, GA4/DataLayer, Node.js (BFF) e liderança de equipes Front-end em operações como Rommanel, Samsung Argentina e Whirlpool.",
   primaryCta: { label: "Conheça meus projetos", href: "#projetos" },
   secondaryCta: { label: "Entre em contato", href: "#contato" },
 };
