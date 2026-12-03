@@ -6,7 +6,7 @@ export function HeroSection() {
   return (
     <section
       id="inicio"
-      className="border-b border-border bg-surface py-20 sm:py-28"
+      className="border-b border-border bg-surface py-12 sm:py-16"
     >
       <div className="mx-auto max-w-5xl px-4 sm:px-6">
         <p className="font-mono text-xs font-medium tracking-widest text-accent uppercase">

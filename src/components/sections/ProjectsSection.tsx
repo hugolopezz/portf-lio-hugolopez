@@ -2,28 +2,28 @@ import { projectsData } from "@/data/portfolio";
 
 export function ProjectsSection() {
   return (
-    <section id="projetos" className="border-b border-border py-16 sm:py-24">
-      <div className="mx-auto max-w-5xl px-4 sm:px-6">
+    <section id="projetos" className="border-b border-border py-10 sm:py-14">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="max-w-2xl">
           <p className="font-mono text-xs font-medium tracking-widest text-accent uppercase">
             Portfólio técnico
           </p>
-          <h2 className="mt-2 text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
+          <h2 className="mt-1.5 text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
             Projetos em destaque
           </h2>
-          <p className="mt-3 text-base text-muted">
+          <p className="mt-2 text-sm text-muted sm:text-base">
             Contexto técnico, arquitetura e soluções aplicadas em ambientes de
             grande porte.
           </p>
         </div>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-2">
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {projectsData.map((project) => (
             <article
               key={project.id}
-              className={`flex flex-col justify-between rounded-xl border p-6 transition-colors sm:p-7 ${
+              className={`flex flex-col justify-between rounded-xl border p-5 transition-colors ${
                 project.highlight
-                  ? "border-accent/40 bg-surface-elevated hover:border-accent md:col-span-2"
+                  ? "border-accent/40 bg-surface-elevated hover:border-accent"
                   : "border-border bg-surface hover:border-accent/50"
               }`}
             >

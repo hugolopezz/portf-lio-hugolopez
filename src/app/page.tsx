@@ -15,12 +15,12 @@ export default function Home() {
       <Header />
       <main className="flex-1">
         <HeroSection />
+        <ProjectsSection />
+        <PokeHeroSection />
         <AboutSection />
         <ExperienceSection />
-        <ProjectsSection />
         <LeadershipSection />
         <SkillsSection />
-        <PokeHeroSection />
         <ContactSection />
       </main>
       <Footer />
