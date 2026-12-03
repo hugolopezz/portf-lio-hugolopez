@@ -61,7 +61,7 @@ export function ExperienceSection() {
                 </div>
 
                 <div className="lg:col-span-8">
-                  <ul className="space-y-2 text-sm leading-relaxed text-muted">
+                  <ul className="space-y-2.5 text-[15px] leading-relaxed text-slate-100">
                     {exp.responsibilities.map((item) => (
                       <li key={item} className="flex items-start gap-2.5">
                         <span
