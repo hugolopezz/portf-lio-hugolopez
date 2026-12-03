@@ -9,7 +9,7 @@ export function PokeHeroSection() {
     process.cwd(),
     "public",
     "images",
-    "pokehero.png"
+    "pokehero.jpg"
   );
   const hasScreenshot = fs.existsSync(screenshotPath);
 
@@ -84,7 +84,7 @@ export function PokeHeroSection() {
 
                 {hasScreenshot ? (
                   <Image
-                    src="/images/pokehero.png"
+                    src="/images/pokehero.jpg"
                     alt="Captura de tela do projeto Poke Hero World"
                     width={800}
                     height={500}
