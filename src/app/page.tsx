@@ -6,7 +6,6 @@ import { ExperienceSection } from "@/components/sections/ExperienceSection";
 import { ProjectsSection } from "@/components/sections/ProjectsSection";
 import { LeadershipSection } from "@/components/sections/LeadershipSection";
 import { SkillsSection } from "@/components/sections/SkillsSection";
-import { PokeHeroSection } from "@/components/sections/PokeHeroSection";
 import { ContactSection } from "@/components/sections/ContactSection";
 
 export default function Home() {
@@ -15,10 +14,9 @@ export default function Home() {
       <Header />
       <main className="flex-1">
         <HeroSection />
-        <PokeHeroSection />
         <ProjectsSection />
-        <AboutSection />
         <ExperienceSection />
+        <AboutSection />
         <LeadershipSection />
         <SkillsSection />
         <ContactSection />
