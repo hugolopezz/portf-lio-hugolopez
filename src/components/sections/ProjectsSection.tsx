@@ -1,6 +1,15 @@
 import { ExternalLink } from "lucide-react";
 import { brandLinks, projectsData } from "@/data/portfolio";
 
+const brandBadgeColors: Record<string, string> = {
+  Rommanel: "bg-amber-400/15 text-amber-300 border-amber-400/40",
+  "Samsung Argentina": "bg-blue-400/15 text-blue-300 border-blue-400/40",
+  Brastemp: "bg-orange-400/15 text-orange-300 border-orange-400/40",
+  Consul: "bg-emerald-400/15 text-emerald-300 border-emerald-400/40",
+  KitchenAid: "bg-rose-400/15 text-rose-300 border-rose-400/40",
+  "Compra Certa": "bg-cyan-400/15 text-cyan-300 border-cyan-400/40",
+};
+
 export function ProjectsSection() {
   return (
     <section id="projetos" className="border-b border-border py-14 sm:py-20">
@@ -24,25 +33,40 @@ export function ProjectsSection() {
           <span className="mr-1 font-mono text-[11px] tracking-wider text-muted uppercase">
             Marcas:
           </span>
-          {brandLinks.map((brand) => (
-            <a
-              key={brand.name}
-              href={brand.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-surface px-3 py-1.5 text-xs font-semibold tracking-tight text-foreground transition-colors hover:border-accent hover:text-accent"
-            >
-              <span>{brand.name}</span>
-              <ExternalLink className="h-3 w-3 opacity-60" aria-hidden="true" />
-            </a>
-          ))}
+          {brandLinks.map((brand) => {
+            const colorClass =
+              brandBadgeColors[brand.name] ??
+              "bg-cyan-400/15 text-cyan-300 border-cyan-400/40";
+            return (
+              <a
+                key={brand.name}
+                href={brand.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-lg border border-border bg-surface-elevated px-3.5 py-2 text-xs font-semibold tracking-tight text-white shadow-sm transition-all hover:border-accent hover:text-accent"
+              >
+                <span
+                  className={`inline-flex h-5 w-5 items-center justify-center rounded border font-mono text-[10px] font-bold ${colorClass}`}
+                  aria-hidden="true"
+                >
+                  {brand.name.slice(0, 2).toUpperCase()}
+                </span>
+                <span>{brand.name}</span>
+                <ExternalLink className="h-3 w-3 opacity-70" aria-hidden="true" />
+              </a>
+            );
+          })}
         </div>
 
         <div className="mt-8 grid gap-6 md:grid-cols-2">
           {projectsData.map((project) => (
             <article
               key={project.id}
-              className="group flex flex-col justify-between rounded-2xl border border-border bg-surface p-6 transition-all hover:border-cyan-500/40 hover:bg-surface-elevated sm:p-7"
+              className={`group flex flex-col justify-between rounded-2xl border p-6 transition-all hover:border-cyan-400/60 hover:bg-surface-elevated sm:p-7 ${
+                project.highlight
+                  ? "border-cyan-400/50 border-t-2 border-t-cyan-400 bg-surface-elevated shadow-lg shadow-cyan-950/20"
+                  : "border-border bg-surface"
+              }`}
             >
               <div>
                 <div className="flex items-center justify-between gap-2">
