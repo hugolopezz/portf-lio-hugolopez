@@ -46,7 +46,7 @@ export function ProjectsSection() {
         />
 
         <div className="mt-8 grid gap-4 md:grid-cols-3">
-          {projectsData.map((project, i) => {
+          {projectsData.filter((p) => p.highlight).map((project, i) => {
             const t = tones[i % tones.length];
             const tags = project.highlight ? null : project.details;
 
@@ -149,8 +149,78 @@ export function ProjectsSection() {
               </article>
             );
           })}
+
+          <WhirlpoolCard />
         </div>
       </div>
     </section>
+  );
+}
+
+function WhirlpoolCard() {
+  const items = projectsData.filter((p) => !p.highlight);
+  const colTones = [tones[1], tones[2], tones[3]];
+
+  return (
+    <article className="reveal flex flex-col rounded-2xl border border-violet-400/30 bg-gradient-to-br from-violet-500/12 via-surface-elevated to-surface-elevated p-5 transition-all hover:-translate-y-0.5 hover:border-violet-300/60 sm:p-6 md:col-span-3">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="flex items-center gap-3">
+          <BrandLogo name="Whirlpool" size="sm" />
+          <span className="text-xs font-semibold tracking-wide text-violet-300 uppercase">
+            Whirlpool
+          </span>
+        </div>
+        <div className="flex flex-wrap gap-2">
+          {["Brastemp", "Consul", "KitchenAid", "Compra Certa"].map((brand) => (
+            <span
+              key={brand}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-white/10 bg-background/60 py-1 pr-2.5 pl-1 text-xs font-semibold text-foreground"
+            >
+              <BrandLogo name={brand} size="xs" />
+              {brand}
+            </span>
+          ))}
+        </div>
+      </div>
+
+      <h3 className="mt-4 text-lg font-bold leading-snug text-foreground sm:text-xl">
+        Design System, Micro Front-end e Black Friday
+      </h3>
+      <p className="mt-2 text-sm leading-relaxed text-muted">
+        3 anos e 7 meses como Tech Lead nas marcas do grupo.
+      </p>
+
+      <div className="mt-5 grid gap-4 md:grid-cols-3">
+        {items.map((project, i) => {
+          const t = colTones[i % colTones.length];
+          return (
+            <div
+              key={project.id}
+              className="rounded-xl border border-white/10 bg-background/50 p-4"
+            >
+              <div className="flex items-center gap-2.5">
+                <span className={`flex h-6 w-6 items-center justify-center rounded-md text-[11px] font-bold ${t.badge}`}>
+                  {i + 1}
+                </span>
+                <h4 className="text-base font-bold text-foreground">
+                  {project.title.replace("Arquitetura ", "")}
+                </h4>
+              </div>
+              <p className="mt-2 text-sm text-muted">{project.description}</p>
+              {project.details && (
+                <ul className="mt-3 space-y-1.5 text-sm font-medium text-slate-200">
+                  {project.details.map((d) => (
+                    <li key={d} className="flex items-start gap-2">
+                      <span className={`mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full ${t.dot}`} aria-hidden="true" />
+                      {d}
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          );
+        })}
+      </div>
+    </article>
   );
 }
