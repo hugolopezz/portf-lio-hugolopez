@@ -39,7 +39,7 @@ export const heroData = {
   headline:
     "Construindo soluções digitais escaláveis e experiências de software de qualidade.",
   description:
-    "Desenvolvedor de Software Sênior com experiência em arquitetura Front-end, desenvolvimento Full Stack, soluções de e-commerce em VTEX, GA4, DataLayer, estabilidade em Black Friday e liderança técnica em empresas como Whirlpool e Samsung Argentina.",
+    "Desenvolvedor de Software Sênior com experiência em arquitetura Front-end, desenvolvimento Full Stack, soluções de e-commerce em VTEX, GA4, DataLayer e liderança técnica em empresas como Rommanel, Whirlpool e Samsung Argentina.",
   primaryCta: { label: "Conheça meus projetos", href: "#projetos" },
   secondaryCta: { label: "Entre em contato", href: "#contato" },
 };
