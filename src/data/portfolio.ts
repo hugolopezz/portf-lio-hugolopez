@@ -292,7 +292,7 @@ export const skillsData: SkillCategory[] = [
   },
   {
     category: "Back-end",
-    items: ["Node.js", "APIs REST", "GraphQL", "BFF"],
+    items: ["Node.js", "Golang", "APIs REST", "GraphQL", "WebSockets", "BFF"],
   },
   {
     category: "E-commerce & Analytics",
@@ -371,7 +371,7 @@ export const pokeHeroData = {
     "Fora do e-commerce: jogo web em tempo real que idealizei, construí e opero sozinho, de ponta a ponta.",
   pillars: [
     { title: "Front-end", detail: "React · Next.js" },
-    { title: "Back-end", detail: "Go · WebSockets" },
+    { title: "Back-end", detail: "Golang · Node.js" },
     { title: "AWS", detail: "RDS · infraestrutura" },
     { title: "DevOps", detail: "CI/CD · deploy" },
     { title: "Conversão", detail: "Funil · Stripe · PIX" },
@@ -390,7 +390,7 @@ export const pokeHeroData = {
   stacks: [
     "TypeScript",
     "React / Next.js",
-    "Go",
+    "Golang",
     "WebSockets",
     "PostgreSQL",
     "Stripe",
