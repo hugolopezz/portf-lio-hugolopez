@@ -1,13 +1,13 @@
 import { ExternalLink } from "lucide-react";
 import { brandLinks, projectsData } from "@/data/portfolio";
 
-const brandBadgeColors: Record<string, string> = {
-  Rommanel: "bg-amber-400/15 text-amber-300 border-amber-400/40",
-  "Samsung Argentina": "bg-blue-400/15 text-blue-300 border-blue-400/40",
-  Brastemp: "bg-orange-400/15 text-orange-300 border-orange-400/40",
-  Consul: "bg-emerald-400/15 text-emerald-300 border-emerald-400/40",
-  KitchenAid: "bg-rose-400/15 text-rose-300 border-rose-400/40",
-  "Compra Certa": "bg-cyan-400/15 text-cyan-300 border-cyan-400/40",
+const brandDomains: Record<string, string> = {
+  Rommanel: "rommanel.com.br",
+  "Samsung Argentina": "shop.samsung.com",
+  Brastemp: "brastemp.com.br",
+  Consul: "consul.com.br",
+  KitchenAid: "kitchenaid.com.br",
+  "Compra Certa": "compracerta.com.br",
 };
 
 export function ProjectsSection() {
@@ -34,23 +34,24 @@ export function ProjectsSection() {
             Marcas:
           </span>
           {brandLinks.map((brand) => {
-            const colorClass =
-              brandBadgeColors[brand.name] ??
-              "bg-cyan-400/15 text-cyan-300 border-cyan-400/40";
+            const domain = brandDomains[brand.name] ?? "google.com";
             return (
               <a
                 key={brand.name}
                 href={brand.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-lg border border-border bg-surface-elevated px-3.5 py-2 text-xs font-semibold tracking-tight text-white shadow-sm transition-all hover:border-accent hover:text-accent"
+                className="inline-flex items-center gap-2.5 rounded-lg border border-slate-600/70 bg-surface-elevated px-3.5 py-2 text-xs font-semibold tracking-tight text-white shadow-sm transition-all hover:border-accent hover:text-accent"
               >
-                <span
-                  className={`inline-flex h-5 w-5 items-center justify-center rounded border font-mono text-[10px] font-bold ${colorClass}`}
-                  aria-hidden="true"
-                >
-                  {brand.name.slice(0, 2).toUpperCase()}
-                </span>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={`https://www.google.com/s2/favicons?domain=${domain}&sz=64`}
+                  alt={`Logo ${brand.name}`}
+                  width={20}
+                  height={20}
+                  className="h-5 w-5 rounded bg-white object-contain p-0.5"
+                  loading="lazy"
+                />
                 <span>{brand.name}</span>
                 <ExternalLink className="h-3 w-3 opacity-70" aria-hidden="true" />
               </a>
