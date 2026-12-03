@@ -280,7 +280,7 @@ export const pokeHeroData = {
   subtitle: "Projeto em destaque — Plataforma Web em Tempo Real",
   url: "https://pokehero.com.br",
   headline:
-    "Plataforma web em tempo real com base de 1.000 clientes ativos diariamente: backend autoritativo em Go, comunicação via WebSockets, pagamentos integrados e deploy na AWS.",
+    "Jogo autônomo desenvolvido do zero com stack completa de Front-end, Back-end em Go, AWS e DevOps — operando com base de 1.000 clientes ativos diariamente.",
   description:
     "Atuação Full-Stack de ponta a ponta na arquitetura e desenvolvimento de uma aplicação web de alta concorrência, com servidor em tempo real, persistência em PostgreSQL, integração de pagamentos e painel administrativo.",
   highlights: [
