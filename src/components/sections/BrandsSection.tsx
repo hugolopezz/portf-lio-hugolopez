@@ -14,7 +14,6 @@ const context: Record<string, { group: string; tone: string }> = {
 const facts = [
   { value: "6", label: "marcas" },
   { value: "2", label: "países" },
-  { value: "Black Friday", label: "sem travar" },
 ];
 
 export function BrandsSection() {

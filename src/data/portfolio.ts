@@ -58,7 +58,7 @@ export const aboutData = {
   ],
   strengths: [
     "Performance",
-    "Black Friday",
+    "Alta escala",
     "Docker + AWS",
     "GA4 / DataLayer",
     "Código sustentável",
@@ -253,14 +253,15 @@ export const projectsData: ProjectItem[] = [
     id: "produtos-digitais",
     number: "04",
     company: "Whirlpool",
-    title: "Produtos Digitais & Estabilidade em Black Friday",
+    title: "Performance em alta escala",
     description:
-      "Produtos digitais e lojas estáveis na Black Friday.",
+      "Lojas preparadas para picos de tráfego, como a Black Friday.",
     detailsLabel: "Entregas e atuação",
     details: [
-      "Tracking e carteira digital",
-      "Cache e lazy loading",
-      "GA4 + DataLayer",
+      "SSR com Next.js",
+      "Cache e menos requisições (BFF)",
+      "Lazy loading e imagens otimizadas",
+      "Monitoramento com GA4 + DataLayer",
     ],
   },
 ];

@@ -186,7 +186,7 @@ function WhirlpoolCard() {
       </div>
 
       <h3 className="mt-4 text-lg font-bold leading-snug text-foreground sm:text-xl">
-        Design System, Micro Front-end e Black Friday
+        Design System, Micro Front-end e performance em alta escala
       </h3>
       <p className="mt-2 text-sm leading-relaxed text-muted">
         3 anos e 7 meses como Tech Lead nas marcas do grupo.
