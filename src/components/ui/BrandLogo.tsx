@@ -11,6 +11,13 @@ const domains: Record<string, string> = {
   Econverse: "econverse.com.br",
 };
 
+// Marcas cujo favicon público é de baixa resolução: monograma nítido em código
+const monograms: Record<string, { text: string; className: string }> = {
+  ROMMANEL: { text: "R", className: "bg-neutral-950 text-[#d4af37] font-serif italic" },
+  Rommanel: { text: "R", className: "bg-neutral-950 text-[#d4af37] font-serif italic" },
+  Consul: { text: "C", className: "bg-[#78b51e] text-white font-sans" },
+};
+
 function initials(name: string) {
   return name
     .split(/\s+/)
@@ -28,6 +35,7 @@ export function BrandLogo({
   size?: "xs" | "sm" | "md" | "lg" | "xl";
 }) {
   const domain = domains[name];
+  const mono = monograms[name];
   const box =
     size === "xl"
       ? "h-20 w-20 p-3 rounded-2xl"
@@ -38,6 +46,20 @@ export function BrandLogo({
         : size === "xs"
           ? "h-5 w-5 p-0.5 rounded-md"
           : "h-11 w-11 p-1.5";
+
+  if (mono) {
+    const textSize =
+      size === "xl" ? "text-4xl" : size === "lg" ? "text-3xl" : size === "md" ? "text-2xl" : size === "sm" ? "text-base" : "text-[10px]";
+    return (
+      <span
+        role="img"
+        aria-label={`Logo ${name}`}
+        className={`${box.replace(/p-[\d.]+/g, "")} inline-flex shrink-0 items-center justify-center rounded-xl font-black shadow-sm ring-1 ring-white/10 ${textSize} ${mono.className}`}
+      >
+        {mono.text}
+      </span>
+    );
+  }
 
   return (
     <span
