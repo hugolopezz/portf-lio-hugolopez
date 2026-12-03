@@ -13,10 +13,10 @@ export const siteConfig = {
 } as const;
 
 export const navItems = [
-  { label: "Início", href: "#inicio" },
-  { label: "Sobre mim", href: "#sobre" },
-  { label: "Experiência", href: "#experiencia" },
+  { label: "Marcas", href: "#marcas" },
   { label: "Projetos", href: "#projetos" },
+  { label: "Experiência", href: "#experiencia" },
+  { label: "Sobre mim", href: "#sobre" },
   { label: "Tecnologias", href: "#tecnologias" },
   { label: "Contato", href: "#contato" },
 ] as const;

@@ -1,14 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --background: #0f172a;
-  --surface: #162032;
-  --surface-elevated: #1e293b;
+  --background: #0a0f1c;
+  --surface: #111827;
+  --surface-elevated: #172033;
   --foreground: #f8fafc;
-  --muted: #cbd5e1;
-  --border: #334155;
-  --accent: #38bdf8;
-  --accent-hover: #7dd3fc;
+  --muted: #a8b3c7;
+  --border: #243049;
+  --accent: #22d3ee;
+  --accent-hover: #67e8f9;
+  --accent-2: #a78bfa;
 }
 
 @theme inline {
@@ -20,6 +21,7 @@
   --color-border: var(--border);
   --color-accent: var(--accent);
   --color-accent-hover: var(--accent-hover);
+  --color-accent-2: var(--accent-2);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
@@ -42,9 +44,72 @@ body {
   text-rendering: optimizeLegibility;
 }
 
+.text-gradient {
+  background: linear-gradient(90deg, var(--accent) 0%, var(--accent-2) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-grid {
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at top, black 30%, transparent 75%);
+}
+
 a:focus-visible,
 button:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
   border-radius: 6px;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p,
+li {
+  text-wrap: pretty;
+}
+
+/* Entrada suave das seções ao rolar (navegadores com scroll-driven animations) */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal {
+      animation: reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+  }
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Animação de entrada do hero */
+@media (prefers-reduced-motion: no-preference) {
+  .fade-up {
+    animation: reveal 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .fade-up-delay {
+    animation: reveal 0.7s 0.15s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
+::selection {
+  background: rgba(34, 211, 238, 0.25);
+  color: #fff;
 }
