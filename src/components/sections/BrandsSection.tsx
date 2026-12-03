@@ -3,12 +3,12 @@ import { brandLinks } from "@/data/portfolio";
 import { BrandLogo } from "@/components/ui/BrandLogo";
 
 const context: Record<string, { group: string; tone: string }> = {
-  Rommanel: { group: "E-commerce · VTEX IO", tone: "hover:border-amber-300/70 hover:shadow-amber-500/20" },
+  Rommanel: { group: "E-commerce próprio", tone: "hover:border-amber-300/70 hover:shadow-amber-500/20" },
   "Samsung Argentina": { group: "Checkout customizado", tone: "hover:border-sky-300/70 hover:shadow-sky-500/20" },
-  Brastemp: { group: "Whirlpool", tone: "hover:border-cyan-300/70 hover:shadow-cyan-500/20" },
-  Consul: { group: "Whirlpool", tone: "hover:border-emerald-300/70 hover:shadow-emerald-500/20" },
-  KitchenAid: { group: "Whirlpool", tone: "hover:border-rose-300/70 hover:shadow-rose-500/20" },
-  "Compra Certa": { group: "Whirlpool", tone: "hover:border-violet-300/70 hover:shadow-violet-500/20" },
+  Brastemp: { group: "Tracking", tone: "hover:border-cyan-300/70 hover:shadow-cyan-500/20" },
+  Consul: { group: "Tracking", tone: "hover:border-emerald-300/70 hover:shadow-emerald-500/20" },
+  KitchenAid: { group: "Tracking", tone: "hover:border-rose-300/70 hover:shadow-rose-500/20" },
+  "Compra Certa": { group: "Carteira digital", tone: "hover:border-violet-300/70 hover:shadow-violet-500/20" },
 };
 
 const facts = [
